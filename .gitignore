@@ -1,0 +1,30 @@
+# Ignore dataset
+edge_ai_dataset/
+datasets/
+data/
+
+# Ignore model output files
+model_out/
+*.tflite
+*.h5
+*.pb
+
+# Ignore virtual environment
+venv/
+ENV/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore logs and temp files
+*.log
+*.tmp
+*.DS_Store
+
+# Ignore Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
